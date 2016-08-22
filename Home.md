@@ -25,4 +25,6 @@ References and systematic material on machine thinkers
 
 > In birds, destruction of a clutch by predators (or removal by humans, for example the California condor breeding program) results in double clutching
 
-- To avoid analogical overloading, should move this to queck's boids [_queck development is on hold however_]
+- To avoid analogical overloading, should move this to queck's boids
+  - [_queck development is on hold however sent to Google Spaces board_]
+  - added to [_@NAlogical_](https://github.com/lmmx/NAlogical/) project
