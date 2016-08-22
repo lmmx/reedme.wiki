@@ -18,7 +18,8 @@ References and systematic material on machine thinkers
 
     > _all those eggs produced by birds, amphibians, or reptiles, often at a single time, particularly those laid in a nest._ <sup>†</sup>
 
-  … ∴ 
+  … ∴ ideas with which one creates wheels to navigate ground truth (statistical NLP models, etc.) are given as URLs, and the means through which we take ahold of the wheels for our own understanding [human-readable page titles] are the 'clutches'.  
+   <sub>↪ _aside_: Without wanting to confuse the reader with double meaning here, it's also nice to have 'clutch' as 'collection of eggs' given the queck analogy</sub>
 
 <sup>†</sup> [via _Wikipedia_](https://en.wikipedia.org/wiki/Clutch_(eggs)), which also notes:
 
