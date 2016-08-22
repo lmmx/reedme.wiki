@@ -11,7 +11,8 @@ References and systematic material on machine thinkers
 
          > emerging field focussed on info theory and the 2nd law of thermodynamics, including biochemical adaption  
 
-         <sup>[_or words to that effect…_] [via tweet](https://twitter.com/biochemistries/status/765994164731469824)</sup> in notes collected at: [spin.systems/flow](http://spin.systems/flow) `::` [Causal entropic forces](https://github.com/spin-systems/flow/wiki/Causal-entropic-forces)
+         <sup>[_or words to that effect…_] [via tweet](https://twitter.com/biochemistries/status/765994164731469824)</sup> in notes collected at:  
+         ❧ [spin.systems/flow](http://spin.systems/flow) `::` [Causal entropic forces](https://github.com/spin-systems/flow/wiki/Causal-entropic-forces)
 
  … 'clutch' being:
 
