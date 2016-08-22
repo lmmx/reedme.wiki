@@ -7,7 +7,7 @@ References and systematic material on machine thinkers
   - whereas [queck](https://github.com/lmmx/queck) is about latent ideas, ∴ 'egg' concept;
   - the _reeds_ of this piece are Blaise Pascal's metaphor for humans as thinking beings ([see main page](https://github.com/lmmx/reedme/)), the engine of reason itself, one of 3 orders in the world. Order being intrinsically linked to concepts of engines and motion via thermodynamics (and 'clutch' being:
 
-  > _all those eggs produced by birds, amphibians, or reptiles, often at a single time, particularly those laid in a nest._ <sup>†</sup>
+    > _all those eggs produced by birds, amphibians, or reptiles, often at a single time, particularly those laid in a nest._ <sup>†</sup>
 
   … ∴ 
 
